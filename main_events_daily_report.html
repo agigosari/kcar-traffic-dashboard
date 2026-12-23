@@ -38,9 +38,25 @@
       max-width: 1200px;
       width: 100%;
     }
-    body.export-all .report-container {
-      width: 1200px;
+    body.export-all,
+    body.export-daily,
+    body.export-weekly {
+      padding: 16px;
     }
+    body.export-all .report-container,
+    body.export-daily .report-container,
+    body.export-weekly .report-container {
+      width: 1200px;
+      padding: 28px 32px;
+    }
+    body.export-daily .view-tabs,
+    body.export-weekly .view-tabs { display: none; }
+    body.export-daily #sec-daily { display: block !important; }
+    body.export-daily #sec-weekly,
+    body.export-daily .report-notes { display: none !important; }
+    body.export-weekly #sec-daily { display: none !important; }
+    body.export-weekly #sec-weekly { display: block !important; }
+    body.export-weekly .report-notes { display: block !important; }
     .report-header {
       margin-bottom: 18px;
       display: flex;
@@ -558,74 +574,6 @@
         <circle cx="8" cy="0" r="3.5" fill="#111827"/>
         <text x="22" y="4" font-size="11.5" font-weight="700" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">통합메인 합계</text>
       </g>
-    
-        </svg>
-      </div>
-    </div>
-  
-  
-    <div class="chart-card" style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:18px 20px 14px; margin-top:16px; box-shadow:0 1px 4px rgba(0,0,0,0.03);">
-      <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:8px; padding:0 4px;">
-        <h3 style="font-size:15px; font-weight:800; color:#0f172a; margin:0;">누적 UV (최근 10일)</h3>
-        <span style="font-size:12px; color:#64748b; font-weight:500;">12/13 ~ 12/22</span>
-      </div>
-      <div style="width:100%; overflow-x:auto;">
-        <svg viewBox="0 0 1128 358" style="width:100%; height:auto; display:block;" xmlns="http://www.w3.org/2000/svg">
-          
-      <text x="161" y="33" text-anchor="end" font-size="12" font-weight="700" fill="#1e293b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">바이크 클릭</text>
-      <rect x="175" y="20" width="818" height="17" rx="4" fill="#f1f5f9"/>
-      <rect x="175" y="20" width="818.0" height="17" rx="4" fill="#0d9488" opacity="0.88"/>
-      <text x="1005.0" y="33" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">15 <tspan font-weight="500" fill="#64748b">(44.1%)</tspan></text>
-    
-      <text x="161" y="63" text-anchor="end" font-size="12" font-weight="700" fill="#1e293b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">중고차 바로가기 클릭</text>
-      <rect x="175" y="50" width="818" height="17" rx="4" fill="#f1f5f9"/>
-      <rect x="175" y="50" width="436.3" height="17" rx="4" fill="#2563eb" opacity="0.88"/>
-      <text x="1005.0" y="63" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">8 <tspan font-weight="500" fill="#64748b">(23.5%)</tspan></text>
-    
-      <text x="161" y="93" text-anchor="end" font-size="12" font-weight="700" fill="#1e293b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">내차사기 클릭</text>
-      <rect x="175" y="80" width="818" height="17" rx="4" fill="#f1f5f9"/>
-      <rect x="175" y="80" width="218.1" height="17" rx="4" fill="#7c3aed" opacity="0.88"/>
-      <text x="1005.0" y="93" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">4 <tspan font-weight="500" fill="#64748b">(11.8%)</tspan></text>
-    
-      <text x="161" y="123" text-anchor="end" font-size="12" font-weight="500" fill="#1e293b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">직거래 클릭</text>
-      <rect x="175" y="110" width="818" height="17" rx="4" fill="#f1f5f9"/>
-      <rect x="175" y="110" width="109.1" height="17" rx="4" fill="#0891b2" opacity="0.88"/>
-      <text x="1005.0" y="123" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">2 <tspan font-weight="500" fill="#64748b">(5.9%)</tspan></text>
-    
-      <text x="161" y="153" text-anchor="end" font-size="12" font-weight="500" fill="#1e293b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">상단빅배너 클릭</text>
-      <rect x="175" y="140" width="818" height="17" rx="4" fill="#f1f5f9"/>
-      <rect x="175" y="140" width="54.5" height="17" rx="4" fill="#dc2626" opacity="0.88"/>
-      <text x="1005.0" y="153" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">1 <tspan font-weight="500" fill="#64748b">(2.9%)</tspan></text>
-    
-      <text x="161" y="183" text-anchor="end" font-size="12" font-weight="500" fill="#1e293b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">내차팔기 클릭</text>
-      <rect x="175" y="170" width="818" height="17" rx="4" fill="#f1f5f9"/>
-      <rect x="175" y="170" width="54.5" height="17" rx="4" fill="#d97706" opacity="0.88"/>
-      <text x="1005.0" y="183" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">1 <tspan font-weight="500" fill="#64748b">(2.9%)</tspan></text>
-    
-      <text x="161" y="213" text-anchor="end" font-size="12" font-weight="500" fill="#1e293b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">신차렌트 클릭</text>
-      <rect x="175" y="200" width="818" height="17" rx="4" fill="#f1f5f9"/>
-      <rect x="175" y="200" width="54.5" height="17" rx="4" fill="#4f46e5" opacity="0.88"/>
-      <text x="1005.0" y="213" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">1 <tspan font-weight="500" fill="#64748b">(2.9%)</tspan></text>
-    
-      <text x="161" y="243" text-anchor="end" font-size="12" font-weight="500" fill="#1e293b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">렌트특가 클릭</text>
-      <rect x="175" y="230" width="818" height="17" rx="4" fill="#f1f5f9"/>
-      <rect x="175" y="230" width="54.5" height="17" rx="4" fill="#ea580c" opacity="0.88"/>
-      <text x="1005.0" y="243" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">1 <tspan font-weight="500" fill="#64748b">(2.9%)</tspan></text>
-    
-      <text x="161" y="273" text-anchor="end" font-size="12" font-weight="500" fill="#1e293b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">마이카 클릭</text>
-      <rect x="175" y="260" width="818" height="17" rx="4" fill="#f1f5f9"/>
-      <rect x="175" y="260" width="54.5" height="17" rx="4" fill="#be123c" opacity="0.88"/>
-      <text x="1005.0" y="273" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">1 <tspan font-weight="500" fill="#64748b">(2.9%)</tspan></text>
-    
-      <text x="161" y="303" text-anchor="end" font-size="12" font-weight="500" fill="#1e293b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">차량검색 시도</text>
-      <rect x="175" y="290" width="818" height="17" rx="4" fill="#f1f5f9"/>
-      
-      <text x="1005.0" y="303" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">0 <tspan font-weight="500" fill="#64748b">(0.0%)</tspan></text>
-    
-      <text x="161" y="333" text-anchor="end" font-size="12" font-weight="500" fill="#1e293b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">중고차렌트 클릭</text>
-      <rect x="175" y="320" width="818" height="17" rx="4" fill="#f1f5f9"/>
-      
-      <text x="1005.0" y="333" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">0 <tspan font-weight="500" fill="#64748b">(0.0%)</tspan></text>
     
         </svg>
       </div>
